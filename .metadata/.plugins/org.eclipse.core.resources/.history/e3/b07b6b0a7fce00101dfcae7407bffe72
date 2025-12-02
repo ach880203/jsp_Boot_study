@@ -1,0 +1,33 @@
+package com.saeyan.controller.service;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.saeyan.controller.repository.BoardRepository;
+import com.saeyan.dto.BoardVO;
+
+@Service
+public class BoardService {
+
+	@Autowired
+	private BoardRepository boardRepository;
+
+	public List<BoardVO> selectAllboard() {
+
+		return boardRepository.selectAllBoards();
+
+	}
+
+	public void insertBoard(BoardVO vo) {
+
+		boardRepository.insertBoard(vo);
+
+	}
+
+	public BoardVO selectOneByNum(int num) {
+		return boardRepository.selectOneByNum(num);
+	}
+
+}

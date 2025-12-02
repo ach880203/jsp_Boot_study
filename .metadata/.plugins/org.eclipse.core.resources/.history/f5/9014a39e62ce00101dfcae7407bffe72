@@ -1,0 +1,19 @@
+package com.saeyan.controller.service;
+
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.saeyan.controller.repository.BoardRepository;
+import com.saeyan.dto.BoardVO;
+
+@Service
+public class BoardService {
+
+	
+	private BoardRepository boardRepository;
+	public List<BoardVO> selectAllboard() {
+		return null;
+	}
+
+}

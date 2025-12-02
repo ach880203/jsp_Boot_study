@@ -1,0 +1,9 @@
+package com.saeyan.controller.repository;
+
+import org.springframework.stereotype.Repository;
+
+//DB연동 part
+@Repository
+public class BoardRepository {
+
+}

@@ -1,0 +1,5 @@
+package com.saeyan.controller.service;
+
+public class BoardSevice {
+
+}
